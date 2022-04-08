@@ -1,6 +1,7 @@
 # Segreti post-partita
 
 https://www.twitch.tv/sabaku_no_sutoriimaa
+https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit
 
 ## Cosa si nasconde alle coordinate GPS?
 Una persona, conosciuta come Nutsfornuts nel Discord di Inscryption, [si è recata alle coordinate in diretta streaming](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batteria del suo telefono si stava scaricando, quindi si è recato in un negozio lì vicino.
@@ -697,8 +698,9 @@ But there is a new Indizio between the `<` and `>`! It seems to be an URL!
 
 <details>
 <summary>
-The Indizio
+La cifra
 </summary>
+
 `https://www.|kaminskim|fg.com/orderform`
 </details>
 
@@ -736,11 +738,11 @@ Presumably entering your mailing address was the Risposta to this Indizio, thoug
 
 </details>
 
-## indizio finale
+## Indizio finale
 
 <details>
 <summary>
-The Indizio
+La cifra
 </summary>
 
 Kaminski Backup Disks were received by multiple individuals, presumably people that entered their information in the form of the Kaminski site. They are listed below in the order they were received in the mail.
@@ -932,5 +934,3 @@ PSA: The ‘Lucky Carder’ YouTube-channel (this one) is created and maintained
 And the final line, The End, signifies the ARG is now over.
 
 </details>
-
-https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit
