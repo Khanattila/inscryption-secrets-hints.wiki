@@ -1,5 +1,7 @@
 # Segreti post-partita
 
+https://www.twitch.tv/sabaku_no_sutoriimaa
+
 ## Cosa si nasconde alle coordinate GPS?
 Una persona, conosciuta come Nutsfornuts nel Discord di Inscryption, [si è recata alle coordinate in diretta streaming](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batteria del suo telefono si stava scaricando, quindi si è recato in un negozio lì vicino.
 
