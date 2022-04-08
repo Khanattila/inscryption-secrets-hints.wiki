@@ -420,77 +420,61 @@ Nuovo testo tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il te
 
 ## Indizio 3.1
 
-<details>
-<summary>
-The Indizio
-</summary>
-BCK2B3GNN!NG
-</details>
+`BCK2B3GNN!NG`
 
 <details>
 <summary>
 Suggerimento 1
 </summary>
-You might like to know that Inscryption is based on a Ludum Dare game called 'Sacrifices must be made'.
-</details>
 
-<details>
-<summary>
-Suggerimento 1
-</summary>
-There is a difference between the original version of SMBM and the post-LD version. Be sure to play the original version (without the bugfixes).
-</details>
-
-<details>
-<summary>
-Suggerimento 3
-</summary>
-The original version of the LD game checks for a `cipher.cipher` file if you finish it. (The 'bugfix' version does _not_ do this).
-What cipher to enter?
-</details>
-
-<details>
-<summary>
-Suggerimento 4
-</summary>
-Use the cipher obtained from Indizio 2: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`.
-</details>
-
-<details>
-<summary>
-Risposta
-</summary>
-
-By doing this and then completing the game, it will print the message 
-![](https://lh4.googleusercontent.com/rt9ro9tL_SjDbi7JnpWceNsZ-JRkIcjOXp4WGXdySO9tjnllY8K7KT2CFvStJK2lvL6OnvVLAS2ML5ILXGSyJFaVLsRsPXy4zWj15-rO7S9BfOHQr-cPcR5tUPpGII72d-tfhaMF=s1600)
-
-`WHTL!ESAHEAD`
-
-'What lies ahead' in l33tspeak.
-
-</details>
-
-## Indizio 3.2
-
-<details>
-<summary>
-The Indizio
-</summary>
-MANATEE##
-</details>
-
-<details>
-<summary>
-Suggerimento 1
-</summary>
-A manatee is a water animal.
+Potresti voler sapere che Inscryption è basato su un gioco per Ludum Dare 43 chiamato [Sacrifices Must Be Made](https://dmullinsgames.itch.io/sacrifices-must-be-made).
 </details>
 
 <details>
 <summary>
 Suggerimento 2
 </summary>
-There is a reference to a card game that has to do with water somewhere.
+C'è una differenza tra la versione originale di SMBM e la versione post-LD. Assicurati di giocare la versione originale (senza varie bug fixes). La versione originale del gioco LD cerca un file `cipher.cipher` se lo finisci. La versione corretto non lo fa. Quale cifra inserire?
+</details>
+
+<details>
+<summary>
+Suggerimento 3
+</summary>
+
+Usa la cifra ottenuta dall'indizio 2: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`.
+</details>
+
+<details>
+<summary>
+Risposta
+</summary>
+In questo modo completando il gioco, si avrà il seguente messaggio.
+
+![](https://lh4.googleusercontent.com/rt9ro9tL_SjDbi7JnpWceNsZ-JRkIcjOXp4WGXdySO9tjnllY8K7KT2CFvStJK2lvL6OnvVLAS2ML5ILXGSyJFaVLsRsPXy4zWj15-rO7S9BfOHQr-cPcR5tUPpGII72d-tfhaMF=s1600)
+
+`WHTL!ESAHEAD`
+
+'What lies ahead' in l33t.
+
+</details>
+
+## Indizio 3.2
+
+MANATEE##
+
+<details>
+<summary>
+Suggerimento 1
+</summary>
+Un lamantino (manatee) è un animale acquatico.
+</details>
+
+<details>
+<summary>
+Suggerimento 2
+</summary>
+C'è un riferimento a un gioco di carte che ha a che fare con l'acqua da qualche parte.
 </details>
 
 <details>
