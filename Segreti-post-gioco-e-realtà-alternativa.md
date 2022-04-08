@@ -418,9 +418,7 @@ Testo risultante:
 Nuovo testo tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il terzo indizio.
 </details>
 
-## Indizio 3
-
-### Indizio 3.1
+## Indizio 3.1
 
 <details>
 <summary>
@@ -472,7 +470,7 @@ By doing this and then completing the game, it will print the message
 
 </details>
 
-### Indizio 3.2
+## Indizio 3.2
 
 <details>
 <summary>
@@ -524,7 +522,7 @@ The solution is `ANTONY###`, referring to the 'Manatee Antony' card.
 
 </details>
 
-### Indizio 3.3
+## Indizio 3.3
 
 <details>
 <summary>
@@ -540,7 +538,7 @@ Suggerimento 1
 This is again a Indizio in two parts, separated by the `$$`
 </details>
 
-#### Indizio 3.3.1
+### Indizio 3.3.1
 
 <details>
 <summary>
@@ -581,7 +579,7 @@ The Birchkin is the only monster with the 'Pacifism' ability.
 
 </details>
 
-#### Indizio 3.3.1
+## Indizio 3.3.1
 
 <details>
 <summary>
@@ -659,7 +657,7 @@ turns into
 
 </details>
 
-### Putting in Indizio 3
+## Inserire l'indizio 3
 
 <details>
 <summary>
@@ -727,7 +725,7 @@ Presumably entering your mailing address was the Risposta to this Indizio, thoug
 
 </details>
 
-## Final Indizio
+## indizio finale
 
 <details>
 <summary>
