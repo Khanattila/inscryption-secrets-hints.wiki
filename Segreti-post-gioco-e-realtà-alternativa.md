@@ -1,11 +1,13 @@
 # Segreti post-partita
 
-Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per  [Sabaku no Sutorrimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
+Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per [Sabaku no Sutorrimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
 
 ## Cosa si nasconde alle coordinate GPS?
-Una persona, conosciuta come Nutsfornuts nel Discord di Inscryption, [si è recata alle coordinate in diretta streaming](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batteria del suo telefono si stava scaricando, quindi si è recato in un negozio lì vicino.
+Due persone, conosciute come Nutsfornuts e MemesPraysnek nel Discord di Inscryption, [si sono recati alle coordinate in diretta su Discord](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batterie dei telefoni si stavano scaricando, quindi si sono diretti verso la città alla ricerca di una power bank.
 
-Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hanno quindi deciso di incontrare Nutsfornuts; il trio è poi tornato alle coordinate nel parco: https://clips.twitch.tv/ArbitraryHotCockroachPicoMause-w4I4hGivhsCmFXUM.
+Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hanno quindi deciso di incontrare Nutsfornuts e MemesPraysnek per aiutarli a trovare le cordinate precise; insieme sono tornati alle coordinate nel parco: https://clips.twitch.tv/ArbitraryHotCockroachPicoMause-w4I4hGivhsCmFXUM.
+
+Video completo per chi fosse interessato: [da 1:02:05](https://drive.google.com/file/d/1b2K0tryq31BJSsAn0SaFeA-i7nCUxyc4/view).
 
 Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato una scenetta durante l'incontro. Nutsfornuts ha ricevuto un floppy (per la precisione, un floppy alternativo che non era nel fango da mesi per assicurarsi che potesse essere letto da un computer) da Daniel.
 
