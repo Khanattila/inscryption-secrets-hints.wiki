@@ -368,6 +368,7 @@ Ti ricordi l'Archivista? Ascolta attentamente la sua musica.
 <summary>
 Suggerimento 3
 </summary>
+
 Spero che tu sia in grado di decodificare il codice morse: `-... .. --. . .- .-.`
 </details>
 
@@ -383,14 +384,15 @@ Il codice Morse si traduce in 'BIGEAR'. Si riferisce a Reginald/Barry, ma è anc
 <summary>
 Suggerimento 4
 </summary>
+
 C'è un altro posto dove usare le tue abilità di traduzione del codice Morse. 
 </details>
-
 
 <details>
 <summary>
 Suggerimento 5
 </summary>
+
 Stavolta il codice Morse è correlato allo sfarfallio della luce.
 </details>
 
@@ -398,6 +400,7 @@ Stavolta il codice Morse è correlato allo sfarfallio della luce.
 <summary>
 Suggerimento 6
 </summary>
+
 Il pulsante "Nuova Partita" nell'Atto 3. Notare che nell'Atto 1 lampeggia in modo irregolare.
 </details>
 
@@ -406,7 +409,7 @@ Il pulsante "Nuova Partita" nell'Atto 3. Notare che nell'Atto 1 lampeggia in mod
 Risposta
 </summary>
 
-Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quindi il codice finale è 'BIGEAR$NO#CHANCE'
+Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quindi il codice finale è `BIGEAR$NO#CHANCE`
 </details>
 
 ## Inserire l'Indizio 2
@@ -499,6 +502,7 @@ La cifra
 <summary>
 Suggerimento 1
 </summary>
+
 Un lamantino (manatee) è un animale acquatico.
 </details>
 
@@ -506,6 +510,7 @@ Un lamantino (manatee) è un animale acquatico.
 <summary>
 Suggerimento 2
 </summary>
+
 C'è un riferimento a un gioco di carte che ha a che fare con l'acqua da qualche parte.
 </details>
 
