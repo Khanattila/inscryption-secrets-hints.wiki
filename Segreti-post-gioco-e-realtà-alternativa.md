@@ -420,7 +420,13 @@ Nuovo testo tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il te
 
 ## Indizio 3.1
 
+<details>
+<summary>
+La cifra
+</summary>
+
 `BCK2B3GNN!NG`
+</details>
 
 <details>
 <summary>
@@ -461,7 +467,13 @@ In questo modo completando il gioco, si avrà il seguente messaggio.
 
 ## Indizio 3.2
 
-MANATEE##
+<details>
+<summary>
+La cifra
+</summary>
+
+`MANATEE##`
+</details>
 
 <details>
 <summary>
@@ -510,9 +522,10 @@ The solution is `ANTONY###`, referring to the 'Manatee Antony' card.
 
 <details>
 <summary>
-The Indizio
+La cifra
 </summary>
-B1RCHK1N$$56-57M
+
+`B1RCHK1N$$56-57M`
 </details>
 
 <details>
@@ -521,8 +534,6 @@ Suggerimento 1
 </summary>
 This is again a Indizio in two parts, separated by the `$$`
 </details>
-
-### Indizio 3.3.1
 
 <details>
 <summary>
@@ -562,8 +573,6 @@ The Birchkin is the only monster with the 'Pacifism' ability.
 `PACIFISM` is thus the first Indizio.
 
 </details>
-
-## Indizio 3.3.1
 
 <details>
 <summary>
