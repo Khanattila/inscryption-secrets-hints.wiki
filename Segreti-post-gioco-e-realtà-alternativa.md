@@ -194,7 +194,13 @@ Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 
 ## Indizio 2.1
 
+<details>
+<summary>
+La cifra
+</summary>
+
 `SE:167BP:TRU`.
+</details>
 
 <details>
 <summary>
@@ -242,7 +248,13 @@ Quando i suoi occhi si illuminano di rosso, mostrerà il seguente messaggio: `IA
 
 ## Indizio 2.2
 
+<details>
+<summary>
+La cifra
+</summary>
+
 `23K2F!00R`.
+</details>
 
 <details>
 <summary>
@@ -326,7 +338,13 @@ In realtà, la vera soluzione all'enigma non è quella che ho riportato. Infatti
 
 ## Indizio 2.3
 
+<details>
+<summary>
+La cifra
+</summary>
+
 `ARCHIV$NEW#GAME?`.
+</details>
 
 <details>
 <summary>
