@@ -1,6 +1,7 @@
 # Segreti post-partita
 
 https://www.twitch.tv/sabaku_no_sutoriimaa
+
 https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit
 
 ## Cosa si nasconde alle coordinate GPS?
