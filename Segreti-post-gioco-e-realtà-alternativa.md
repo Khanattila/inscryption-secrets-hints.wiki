@@ -1,8 +1,6 @@
 # Segreti post-partita
 
-https://www.twitch.tv/sabaku_no_sutoriimaa
-
-https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit
+Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per  [Sabaku no Sutorrimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
 
 ## Cosa si nasconde alle coordinate GPS?
 Una persona, conosciuta come Nutsfornuts nel Discord di Inscryption, [si è recata alle coordinate in diretta streaming](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batteria del suo telefono si stava scaricando, quindi si è recato in un negozio lì vicino.
@@ -270,6 +268,7 @@ Leggi l'indizio come due parti separate: `23K2` e `F!OOR`, e guarda nuovamente i
 <summary>
 Suggerimento 2
 </summary>
+
 Il Karnöffel è il più antico gioco di carte europeo identificabile nella storia delle carte da gioco, con una tradizione che continua fino ai giorni nostri.
 </details>
 
@@ -312,6 +311,7 @@ Nello stesso video, si vede anche un altro post-it
 <summary>
 Suggerimento 5
 </summary>
+
 `F!00R` può essere invertito. Nel video di cui sopra, c'era una nota adesiva con `M!RROR RORR!M`.
 </details>
 
@@ -463,6 +463,7 @@ Potresti voler sapere che Inscryption è basato su un gioco per Ludum Dare 43 ch
 <summary>
 Suggerimento 2
 </summary>
+
 C'è una differenza tra la versione originale di SMBM e la versione post-LD. Assicurati di giocare la versione originale (senza varie bug fixes). La versione originale del gioco LD cerca un file `cipher.cipher` se lo finisci. La versione corretto non lo fa. Quale cifra inserire?
 </details>
 
@@ -478,6 +479,7 @@ Usa la cifra ottenuta dall'indizio 2: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`.
 <summary>
 Risposta
 </summary>
+
 In questo modo completando il gioco, si avrà il seguente messaggio.
 
 ![](https://lh4.googleusercontent.com/rt9ro9tL_SjDbi7JnpWceNsZ-JRkIcjOXp4WGXdySO9tjnllY8K7KT2CFvStJK2lvL6OnvVLAS2ML5ILXGSyJFaVLsRsPXy4zWj15-rO7S9BfOHQr-cPcR5tUPpGII72d-tfhaMF=s1600)
@@ -503,7 +505,7 @@ La cifra
 Suggerimento 1
 </summary>
 
-Un lamantino (manatee) è un animale acquatico.
+Un [lamantino](https://it.wikipedia.org/wiki/Trichechus) (manatee) è un animale acquatico.
 </details>
 
 <details>
@@ -511,7 +513,7 @@ Un lamantino (manatee) è un animale acquatico.
 Suggerimento 2
 </summary>
 
-C'è un riferimento a un gioco di carte che ha a che fare con l'acqua da qualche parte.
+Esiste una carta che ha un riferimento all'acqua da qualche parte.
 </details>
 
 <details>
@@ -521,23 +523,21 @@ Suggerimento 3
 
 ![](https://lh4.googleusercontent.com/k1mo-ZsrxI0FQwAAtMd4P6jiz9Wa-T4WA_AGyRwa6l4dFPB76FI_d017efvjBMz4_NL9D1tFLW7GmEfQV_8VdeqNmA57GjNQpybeW6WJgzzyeQrDuObnPxsBuGjgydUMNBqAA9Rw=s1600)
 
-Maybe something about these 'Aqua Romans' can be found elsewhere?
-
+Forse qualcosa di questi "Aqua Romans" può essere trovato altrove?
 </details>
 
 <details>
 <summary>
 Risposta
 </summary>
-It turns out that the Aqua Romans are a 'Smashup' card game idea which Daniel Mullins made many years ago.
 
-See
+È saltato fuori che Aqua Romans è un gioco di carte (stile "Smash-up") che Daniel Mullins ha realizzato molti anni fa.
 
 - https://imgur.com/a/2FCuD
 - https://www.reddit.com/r/smashup/comments/7gb5c7/id_like_to_share_my_first_custom_faction_the_aqua/
 - https://boardgamegeek.com/thread/1892657/article/27571251#27571251
 
-The solution is `ANTONY###`, referring to the 'Manatee Antony' card.
+La soluzione è `ANTONY###`, chiaro riferimento alla carta 'Manatee Antony'.
 
 ![](https://lh4.googleusercontent.com/GlBkmKaVcWLMBeLsLKgcnfQlsN0n7CwvtJOaDFhQvQT65rMvfchOXOUYk-_b7eIaRtb_ReXELhFWiK4tq0DKJn1aKoCHSCSzLE_8ytj6J9vT3J7sUTVhmwmP20MsCMOwHQ5oZmA4=s1600)
 
