@@ -9,7 +9,7 @@ Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hann
 
 Video completo per chi fosse interessato: [da 1:02:05](https://drive.google.com/file/d/1b2K0tryq31BJSsAn0SaFeA-i7nCUxyc4/view).
 
-Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato una scenetta durante l'incontro. Nutsfornuts ha ricevuto un floppy (per la precisione, un floppy alternativo che non era nel fango da mesi per assicurarsi che potesse essere letto da un computer) da Daniel.
+Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato una scenetta durante l'incontro. Nutsfornuts ha ricevuto un floppy (per la precisione, un floppy alternativo che non era nel fango da mesi per assicurarsi che potesse essere letto) da Daniel.
 
 Il contenuto del disco è stato letto e trasmesso in streaming. Purtroppo il video non è più disponile, ma all'interno c'era un singolo file di testo chiamato `file` su cui scritto `thisguymoaned`.
 
