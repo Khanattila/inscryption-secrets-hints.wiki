@@ -732,7 +732,7 @@ I dischi di backup Kaminski sono stati ricevuti da tre persone che hanno inserit
 ![](https://lh3.googleusercontent.com/oYDW2jYSOuck2vnOaZdqrLa9SQ5b7Oo2h0FjIxvY-beDcc7SFyGL8WCguR0s17hnZ83BA2s7f_cjVmU6LIqBdH49WQ0FSb1CrPJrAgwSNOgTsIgY83WufTpUPI3Y3icozw)
 </details>
 
-## La fine
+# La fine
 
 <details>
 <summary>
