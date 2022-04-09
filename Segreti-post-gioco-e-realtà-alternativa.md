@@ -193,9 +193,11 @@ La prima cifra è `918234489010|8339344??|8043!$702D!!$666`. Inserendola quando 
 
 > [5c] Yes, he is equally an<W#GAME?>gry in person.
 
-Si noti che la parte sopra è ancora testo cifrato illeggibile, ma ci sono nuovi indizi tra i `<` and `>`! 
-Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
+---
 
+Si noti che la parte sopra è ancora testo cifrato illeggibile, ma ci sono nuovi indizi tra i `<` and `>`! 
+
+Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 </details>
 
 ## Indizio 2.1
@@ -444,7 +446,9 @@ Testo risultante:
 > [2b] Fucking idiot. The fate of the WORLD if you consider the far-reaching effects... and throw it into a chest with lots of identical disks? Now we have to kiss these fucking Russians' shoes or risk <GNN!NG|MA> the worst fucking fate. I certainly have better things to do than read and reread this top-secret disc. But <NATEE##|B1> no, the fucking idiots at GameFun have to finish their game. IT'S A FUCKING <RCHK1N$> COVER, PEOPLE! [4c] Nobody will play it. 
 Just give me a clone of the Super Weasel Kid so I can print it out so I don't get a knock on my door at eleven o'clock <$56-57M> by an 8-foot Russian. [5c]
 
-Nuovo testo tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il terzo indizio.
+---
+
+C'è del testo strano tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il terzo indizio!
 </details>
 
 ## Indizio 3.1
@@ -541,7 +545,7 @@ Soluzione
 - https://www.reddit.com/r/smashup/comments/7gb5c7/id_like_to_share_my_first_custom_faction_the_aqua/
 - https://boardgamegeek.com/thread/1892657/article/27571251#27571251
 
-La soluzione è `ANTONY###`, chiaro riferimento alla carta "Manatee Antony".
+La soluzione è `ANTONY###`, chiaro riferimento alla carta "Manatee Antony". Questo è l'enigma per cui l'autore aveva creato il floppy.
 
 ![](https://lh4.googleusercontent.com/GlBkmKaVcWLMBeLsLKgcnfQlsN0n7CwvtJOaDFhQvQT65rMvfchOXOUYk-_b7eIaRtb_ReXELhFWiK4tq0DKJn1aKoCHSCSzLE_8ytj6J9vT3J7sUTVhmwmP20MsCMOwHQ5oZmA4=s1600)
 
@@ -561,14 +565,17 @@ La cifra
 <summary>
 Suggerimento 1
 </summary>
-Nuovamente un indizio separato in due parti da `$$`.
+
+Nuovamente un indizio separato in due parti da `$$`. 
+`B1RCHK1N` può essere letto come Birchkin ovviamente.
 </details>
 
 <details>
 <summary>
 Suggerimento 2
 </summary>
-We have seen the Birchkin elsewhere in the game.
+
+Abbiamo già visto Birchkin da qualche parte, in uno dei video di Luke forse?
 </details>
 
 <details>
@@ -576,31 +583,21 @@ We have seen the Birchkin elsewhere in the game.
 Suggerimento 3
 </summary>
 
-The Birchkin is shown in the first of Luke's videos
-
 ![](https://lh3.googleusercontent.com/jjWpgI2DIcqHC9BGPM0RUKzX6Y4lcBO1NpSeRoP8D7qwD9Rn604IJJ0kaSxJ6BdBEjgwqgf2HgX1W872kmbBmfqkEvQ62p1v7Xo6osj3n9LSFa_VRo5oWMiwAwpwRxsV321xJYgT=s1600)
 
-Try looking also for the Birchkin in the extended Daniel Mullins universe.
-
-</details>
-
-<details>
-<summary>
-Suggerimento 4
-</summary>
-The Birchkin was featured in an earlier never-released game called 'Catch Monsters'.
+Prova a cercarlo anche nell'universo esteso di Daniel Mullins, in particoalre in un precedente gioco mai rilasciato chiamato "Catch Monsters".
 </details>
 
 <details>
 <summary>
 Soluzione
 </summary>
-The Birchkin is the only monster with the 'Pacifism' ability.
+
+Il Birchkin è l'unico mostro con l'abilità "Pacifismo".
 
 ![](https://lh4.googleusercontent.com/wB6LQUi5MjTJqrdXtV_upEBejUSDYjVMLJUn2e-Zj7SbteAfA8AJGvx1TZkkLracFSQnvFbqeD3hBcinTEVx8ve0fhUIL8KT4FU7qMxEBTQGtw_IYbC4CwGpZX61SzgfJelHTHNn=s1600)
 
-`PACIFISM` is thus the first Indizio.
-
+`PACIFISM` è quindi il primo indizio.
 </details>
 
 <details>
@@ -608,7 +605,7 @@ The Birchkin is the only monster with the 'Pacifism' ability.
 Suggerimento 4
 </summary>
 
-`56-57M` refers to another game which Daniel Mullins made (free to play).
+`56-57M` si riferisce a un altro gioco realizzato da Daniel Mullins: `Beneath the Surface` (free to play). 
 </details>
 
 <details>
@@ -616,67 +613,31 @@ Suggerimento 4
 Suggerimento 5
 </summary>
 
-The game is `Beneath the Surface`
+Prova a pescare tra 56 e 57 metri di profondità. C'è la possibilità di trovare un vecchio disco:
+
+`OjiiJz2XaVLh3KW/Kt9KDUzqamfn6nfo7pGnxOv7VRL/VN7V7`.
+
+Come decifrarlo però?
 </details>
 
 <details>
 <summary>
 Suggerimento 6
 </summary>
-Try fishing between 56 and 57 meters deep.
+
+Questo gioco, come gli altri di Mullins, cerca un file `cipher.cipher` nella stessa directory del gioco stesso.
+
+Usando la prima cifra, `918234489010|8339344??|8043!$702D!!$666`, il messaggio visualizzato durante la ricerca del vecchio disco viene decifrato.
 </details>
 
 <details>
 <summary>
-Suggerimento 7
-</summary>
-There is a chance of finding an old disk there. It prints as
-
-`OjiiJz2XaVLh3KW/Kt9KDUzqamfn6nfo7pGnxOv7VRL/VN7V7`
-
-How to decrypt it?
-
-</details>
-
-<details>
-<summary>
-Suggerimento 8
+Soluzione
 </summary>
 
-This game looks for a `cipher.cipher` file to be placed in the same directory as the game itself.
-_(We know this from other Daniel Mullins games which do the same)_
+Abbiamo bisogno delle non lettere della risposta per garantire che la cifra abbia la lunghezza corretta.
 
-Which cypher to use?
-
-</details>
-
-<details>
-<summary>
-Suggerimento 9
-</summary>
-
-Using the first cypher, `918234489010|8339344??|8043!$702D!!$666`, the message seen when fishing up the old disk is decrypted.
-it is shown as:
-
-```
-Wh0 kn0ws wh4t secrets 4re inscr!b3d upon it?
-```
-
-How can we put this in the final cipher?
-
-</details>
-
-<details>
-<summary>
-Risposta
-</summary>
-
-We need the non-letters from the Risposta to ensure the cipher has the proper length.  
-Thus  
-`Wh0 kn0ws wh4t secrets 4re inscr!b3d upon it?`  
-turns into  
-`0044!3`
-
+Pertanto `Wh0 kn0ws wh4t secrets 4re inscr!b3d upon it?` diventa `0044!3`.
 </details>
 
 ## Inserire l'indizio 3
@@ -686,9 +647,9 @@ turns into
 Soluzione
 </summary>
 
-Third cypher: `WHTL!ESAHEAD|ANTONY###|PACIFISM$$0044!3`
+Terza cifra: `WHTL!ESAHEAD|ANTONY###|PACIFISM$$0044!3`.
 
-Adding this into `log.txt` decrypts the final part:
+L'aggiunta di questa in `log.txt` decritta la parte finale:
 
 ![](https://lh5.googleusercontent.com/zW4eKlVpNo2pXgagkystXVhLOlwSoMS46aOYjhOy0HPi8L6yDZn8Fuy_yA1GoEKI-OcAQYCvAWNSsELJYZTIJQtDk-8lH1QsTA8kSXbQwQvNQtwzDwNWuCQ9Vk6XY6iclbp3E-q9=s1600)
 
@@ -696,12 +657,11 @@ Adding this into `log.txt` decrypts the final part:
 >
 > [2a] How fitting. [3c]
 
-To read everything in chronological order, use the text snippets with the right numbering between the `[..]` at the appropriate places.
+Per leggere tutto in ordine cronologico, usa i frammenti di testo con la giusta numerazione tra `[..]` nei punti appropriati.
 
 ---
 
-But there is a new Indizio between the `<` and `>`! It seems to be an URL!
-
+Ma c'è un nuovo indizio tra `<` e `>`! Sembra essere un URL!
 </details>
 
 ## Indizio 4
@@ -716,36 +676,57 @@ La cifra
 
 <details>
 <summary>
-Suggerimento 1
+Suggerimento
 </summary>
 
-You can go to https://www.kaminskimfg.com/orderform
+Si può andare su https://www.kaminskimfg.com/orderform e putroppo non puoi proseguire oltre. Il sito mostrava un form, ma dopo che molte persone l'hanno usato, è stato sostituito da una pagina di attesa.
 
-_NOTE: This used to show a form. But after many people entered it, it was replaced by a 'wait for your orders' page._
-
-<details>
-<summary>
-Before and after
-</summary>
-
-Original:
+Pagina originale:
 
 ![](https://lh3.googleusercontent.com/rdrcLOOAntnyt5lKViZl8IsFEfjN2x_48cHKeZuoPYanLyusYF-eo8vXuZIze636ccGoTZ1DOHl5dsLa8wVd0NAzASaS087QdOY_aMQTURE3jS3A5VgDAca-RS7dQQv5_6yS4bg7=s1600)
-
-Current:
-
-![](https://lh6.googleusercontent.com/81_iK_zZSRrxQtPguh0ADHCF3Mvwqk3CzDZv_SOZd9tZ-gUsyWFVlngFJvFSeZOUWdDsjs-_BDkb_hgmmmRSMa8hvt3vqt_GiYzjubhfh_nfZHGDHpuC3A3h9FaBNQ9oX7p2svuA=s1600)
-
-</details>
 </details>
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
+Tre floppy disk sono stati spediti a tre persone diverse, questi i file all'interno.
 
-Presumably entering your mailing address was the Risposta to this Indizio, though I'm not sure if that's confirmed. Either way, multiple people received something in the mail and those items will be discussed below, using [DaBigKahuna's Big Ol' Catch-Me-Up Inscryption Guide(Secret Ending Hunt)](https://docs.google.com/document/u/2/d/e/2PACX-1vTXY6k5k-6p_kjjI_scaBtAjn495e9HqOz8vl95YSBdycjcfU1TUjjT6uWv5b-1R0xvC1SZxGV99Qt7/pub) as reference.
 
+**backup_1##.txt**
+
+`e-Fu#######`
+
+`THANKYOUFOR#||`
+
+`Th# ###`
+
+
+**backup_#2#.txt**
+
+`####QZ6h###`
+
+`|PLAYING##|`
+
+`##e E##`
+
+
+**backup_##3.txt**
+
+`########TS0`
+
+`||NSCRYPTIONFRIEND`
+
+`### #nd`
+
+
+**Versione completa:**
+
+`e-FuQZ6hTS0`
+
+`THANKYOUFOR#|PLAYING##|NSCRYPTIONFRIEND`
+
+`The End`
 </details>
 
 ## Indizio finale
