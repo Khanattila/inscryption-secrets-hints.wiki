@@ -31,6 +31,8 @@ La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned"
 
 # Voglio sbloccare i DATI_VECCHI
 
+## Il primo indizio
+
 Da dove iniziare? Hai già trovato l'indizio fondamentale (penultimo video ERROR nella terza e ultima serie di video se vuoi farli rivedere):  `MYCOLOG1ST12|P3RH4PS??|BL00D$L3TT3R80X`.
 
 <details>
@@ -41,8 +43,6 @@ Immagine del post-it
 ![](https://lh3.googleusercontent.com/_5IHhV8XpNJAap_cbr6ckLWNNWsPsaFUHvu2XGCt-fF5j4Gyj95YY5ludpwDk5GU2Ok6WsXVwt_UMRLY4MXXTmhYfCtkONOHj2D01AUfLNcLD3o07GJdNUihf-BZT8zZdZqbQaNs=s1600)
 
 </details>
-
-## Il primo indizio
 
 L'indizio è una cifra, che nel linguaggio più tecnico indica un metodo di crittografia o decrittografia, in parole più semplici, dobbiamo decodificare un file piuttosto che mettere una password. 
 
