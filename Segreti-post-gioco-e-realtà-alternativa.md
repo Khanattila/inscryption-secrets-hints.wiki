@@ -95,7 +95,7 @@ Puoi tentare la decrittazione digitando `decode log.txt` seguito dalla tua ipote
 
 `MYCOLOG1ST12`.
 
-Già risolto, lo riassumo per la chat.
+Lo hai già risolto, lo riassumo per la chat.
 
 Interagendo assai con i Micologi durante l'Atto 2 del gioco, ti daranno una chiave 3D da usare nell'Atto 3. La posizione in cui usare la loro chiave nell'Atto 3 è circa in basso a destra, posizione corrispondente sulla mappa alla loro capanna nell'Atto 2. Durante la battaglia contro di loro nell'Atto 3, genereranno un mostro il cui nome è molto strano: `9182344890109280129`. L'indizio ci dice che abbiamo bisogno solo dei primi 12 caratteri dal nome della creatura, quindi: `918234489010`.
 
@@ -109,7 +109,7 @@ Foto
 
 ## Indizio 1.2
 
-`P3RHAPS`, ma ti pare che non c'è nulla nei crediti del gioco?
+`P3RHAPS`... ma ti pare che non c'è nulla nei crediti del gioco?
 
 <details>
 <summary>
@@ -662,7 +662,7 @@ Ma c'è un nuovo indizio tra `<` e `>`! Sembra essere un URL!
 `https://www.|kaminskim|fg.com/orderform`
 </details>
 
-## Indizio 4
+## Indizio 4.1
 
 <details>
 <summary>
