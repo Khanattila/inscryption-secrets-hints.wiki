@@ -476,9 +476,7 @@ In questo modo completando il gioco, si avrà il seguente messaggio.
 
 ![](https://lh4.googleusercontent.com/rt9ro9tL_SjDbi7JnpWceNsZ-JRkIcjOXp4WGXdySO9tjnllY8K7KT2CFvStJK2lvL6OnvVLAS2ML5ILXGSyJFaVLsRsPXy4zWj15-rO7S9BfOHQr-cPcR5tUPpGII72d-tfhaMF=s1600)
 
-`WHTL!ESAHEAD`
-
-'What lies ahead' in l33t.
+`WHTL!ESAHEAD`. 'What lies ahead' in l33t.
 
 </details>
 
@@ -529,7 +527,7 @@ Soluzione
 - https://www.reddit.com/r/smashup/comments/7gb5c7/id_like_to_share_my_first_custom_faction_the_aqua/
 - https://boardgamegeek.com/thread/1892657/article/27571251#27571251
 
-La soluzione è `ANTONY###`, chiaro riferimento alla carta 'Manatee Antony'.
+La soluzione è `ANTONY###`, chiaro riferimento alla carta "Manatee Antony".
 
 ![](https://lh4.googleusercontent.com/GlBkmKaVcWLMBeLsLKgcnfQlsN0n7CwvtJOaDFhQvQT65rMvfchOXOUYk-_b7eIaRtb_ReXELhFWiK4tq0DKJn1aKoCHSCSzLE_8ytj6J9vT3J7sUTVhmwmP20MsCMOwHQ5oZmA4=s1600)
 
@@ -549,7 +547,7 @@ La cifra
 <summary>
 Suggerimento 1
 </summary>
-This is again a Indizio in two parts, separated by the `$$`
+Nuovamente un indizio separato in due parti da `$$`.
 </details>
 
 <details>
