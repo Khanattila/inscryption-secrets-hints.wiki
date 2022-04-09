@@ -33,7 +33,7 @@ La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned"
 
 ## Il primo indizio
 
-Da dove iniziare? Hai già trovato l'indizio fondamentale (penultimo video ERROR nella terza e ultima serie di video se vuoi farli rivedere):  `MYCOLOG1ST12|P3RH4PS??|BL00D$L3TT3R80X`.
+Da dove iniziare? Hai già trovato l'indizio fondamentale (penultimo video ERROR nella terza e ultima serie di video se vuoi farlo rivedere):  `MYCOLOG1ST12|P3RH4PS??|BL00D$L3TT3R80X`.
 
 <details>
 <summary>
@@ -170,7 +170,7 @@ Visitarlo nell'Atto 2 ti darà una chiave per l'Atto 3. Quando vai da lui nell'A
 (oppure: `Bone !$ Lord!!$ 666` in l33t)
 </details>
 
-## Inserire l'Indizio 1
+## Il secondo indizio
 
 <details>
 <summary>
@@ -193,9 +193,8 @@ La prima cifra è `918234489010|8339344??|8043!$702D!!$666`. Inserendola quando 
 
 ---
 
-Si noti che la parte sopra è ancora testo cifrato illeggibile, ma ci sono nuovi indizi tra i `<` and `>`! 
-
-Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
+La parte superiore è ancora testo cifrato illeggibile, ma ci sono nuovi indizi tra i `<` and `>`! 
+Mettendo insieme il testo otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 </details>
 
 ## Indizio 2.1
@@ -417,7 +416,7 @@ Soluzione
 Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quindi il codice finale è `BIGEAR$NO#CHANCE`
 </details>
 
-## Inserire l'Indizio 2
+## Il terzo indizio
 
 <details>
 <summary>
@@ -638,7 +637,7 @@ Abbiamo bisogno delle non lettere della risposta per garantire che la cifra abbi
 Pertanto `Wh0 kn0ws wh4t secrets 4re inscr!b3d upon it?` diventa `0044!3`.
 </details>
 
-## Inserire l'indizio 3
+## Il quarto indizio
 
 <details>
 <summary>
@@ -660,17 +659,10 @@ Per leggere tutto in ordine cronologico, usa i frammenti di testo con la giusta 
 ---
 
 Ma c'è un nuovo indizio tra `<` e `>`! Sembra essere un URL!
+`https://www.|kaminskim|fg.com/orderform`
 </details>
 
 ## Indizio 4
-
-<details>
-<summary>
-La cifra
-</summary>
-
-`https://www.|kaminskim|fg.com/orderform`
-</details>
 
 <details>
 <summary>
@@ -740,7 +732,7 @@ I dischi di backup Kaminski sono stati ricevuti da tre persone che hanno inserit
 ![](https://lh3.googleusercontent.com/oYDW2jYSOuck2vnOaZdqrLa9SQ5b7Oo2h0FjIxvY-beDcc7SFyGL8WCguR0s17hnZ83BA2s7f_cjVmU6LIqBdH49WQ0FSb1CrPJrAgwSNOgTsIgY83WufTpUPI3Y3icozw)
 </details>
 
-## Inserire l'indizio 4
+## La fine
 
 <details>
 <summary>
@@ -803,11 +795,10 @@ La versione completa
 > - [1b] I couldn't crack that encryption. I shouldn't even be, but what can I do to kill the fucking time?
 </details>
 
-## La fine
 <details>
 <summary>
 ???
 </summary>
 
-`e-FuQZ6hTS0`, non credo che serva spiegarti cos'è :=)
+`e-FuQZ6hTS0`
 </details>
