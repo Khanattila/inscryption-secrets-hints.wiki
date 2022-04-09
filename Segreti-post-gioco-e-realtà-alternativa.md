@@ -109,9 +109,7 @@ Foto
 
 ## Indizio 1.2
 
-`P3RHAPS`.
-
-Non lo hai risolto, ma come suggerimento di partenza ti dico di guardare attentamente i crediti del gioco. 
+`P3RHAPS`, ma ti pare che non c'è nulla nei crediti del gioco?
 
 <details>
 <summary>
