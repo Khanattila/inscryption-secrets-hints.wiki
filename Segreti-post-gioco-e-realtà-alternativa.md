@@ -55,7 +55,7 @@ Quindi ci sono tre sottoindizi:
 
 ## Va bene, ma dov'è il "lucchetto"?
 
-Questa è assai difficile da capire senza un minimo di esperienza nel mondo dell'informatica, quindi esplicito subito il suggerimento principale. `Ctrl + C` è una scorciatoia classica in una console di comando per interrompere l'attività corrente e ridare il controllo all'utente. 
+Questa è assai difficile da capire senza un minimo di esperienza nel mondo dell'informatica, quindi ti dico che `Ctrl + C` è una scorciatoia classica in una console di comando (CLI) per interrompere l'attività corrente e ridare il controllo all'utente. 
 
 <details>
 <summary>
