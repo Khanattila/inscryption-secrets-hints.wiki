@@ -9,7 +9,7 @@ Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hann
 
 Video completo per chi fosse interessato: [da 1:02:05](https://drive.google.com/file/d/1b2K0tryq31BJSsAn0SaFeA-i7nCUxyc4/view).
 
-Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato una scenetta durante l'incontro. Nutsfornuts ha ricevuto un floppy (per la precisione, un floppy alternativo che non era nel fango da mesi per assicurarsi che potesse essere letto) da Daniel.
+Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato una scenetta durante l'incontro. Nutsfornuts ha infatti ricevuto il floppy da Daniel. Per la precisione, un floppy alternativo, che non era nel fango da mesi per assicurarsi che potesse essere letto. 
 
 Il contenuto del disco è stato letto e trasmesso in streaming. Purtroppo il video non è più disponile, ma all'interno c'era un singolo file di testo chiamato `file` su cui scritto `thisguymoaned`.
 
@@ -34,35 +34,21 @@ L'indizio è una cifra, che nel linguaggio più tecnico indica un metodo di crit
 
 Questo formato di cifra è noto dai precedenti giochi realizzati da Daniel Mullins. Significa che le parti divise da `|`, come facilmente intuibile, sono indizi separati che portano a tre diverse risposte, che, una volta combinate, danno la risposta completa.
 
-Quindi ci sono tre "sottoindizi":
+Quindi ci sono tre sottoindizi:
 - `MYCOLOG1ST12`
 - `P3RH4PS??`
 - `BL00D$L3TT3R80X`
 
 ## Va bene, ma dov'è il "lucchetto"?
 
-<details>
-<summary>
-Suggerimento 1
-</summary>
-
-Devi in qualche modo uscire dal "gioco Inscryption" e accedere al resto dell'unità floppy.
-</details>
-
-<details>
-<summary>
-Suggerimento 2
-</summary>
-
-Il posto per farlo è subito dopo aver avviato un "nuova partita" (ma prima che mostri la grafica).
-</details>
+Questa è assai difficile da capire senza un minimo di esperienza nel mondo dell'informatica, quindi esplicito subito il suggerimento principale. `Ctrl + C` è una scorciatoia classica in una console di comando per interrompere l'attività corrente e ridare il controllo all'utente. 
 
 <details>
 <summary>
 Soluzione
 </summary>
 
-Era difficile da capire senza un minimo di esperienza nella programmazione, ma se premi "Ctrl + C" mentre vengono visualizzate le righe di testo bianche "Caricamento..." si interromperà il programma di gioco, aprendo invece un'interfaccia a riga di comando. Qui hai un paio di comandi per guardarti intorno e interagire con le cartelle e i file memorizzati sull'unità floppy.
+Il posto per farlo è subito dopo aver avviato una Nuova partita, ma prima che venga caricata completamente la grafica. Viene infatti visualizzato un prompt dei comandi durante il caricamento. Riassumendo, `Ctrl + C` mentre inizia l'Atto 2.
 </details>
 
 ## Come interagisco con la CLI?
@@ -72,12 +58,13 @@ Era difficile da capire senza un minimo di esperienza nella programmazione, ma s
 Suggerimenti
 </summary>
 
-Qui ho preferito condensare i suggerimenti, visto che non viene immediato se non si lavora nell'ambiente informatico: 
+Una lista parziale dei comandi è la seguente: 
 
 - scrivi `help` per avere la lista dei comandi disponibili, tieni presente che sono tutti case-sensitive (distingue tra minuscole e maiuscole);
 - `ls` per avere la lista di file correnti nella cartella;
-- `cd` per cambiare cartella (es. `cd NomeDellaCartella`).
-- `open` per aprire un file di testo (es. `open NomeDelFile`).
+- `cd [folder]` per cambiare cartella (es. `cd NomeDellaCartella`);
+- `open [file]` per aprire un file (es. `open NomeDelFile`);
+- `rm [file]` per rimuovere un file (es. `rm NomeDelFile').
 </details>
 
 <details>
@@ -110,20 +97,21 @@ Foto
 
 `P3RHAPS`.
 
-Non lo hai risolto, ma come suggerimento di partenza ti dico che nel precedente gioco di Daniel Mullins, Pony Island, c'era un easter egg noto come "A Beeper, Perhaps??". 
+Non lo hai risolto, ma come suggerimento di partenza ti dico di guardare attentamente i crediti del gioco. 
 
 <details>
 <summary>
 Suggerimento 1
 </summary>
-Guarda attentamente i titoli di coda del gioco.
+
+Nel precedente gioco di Daniel Mullins, Pony Island, c'era un easter egg noto come "A Beeper, Perhaps??"
 </details>
 
 <details>
 <summary>
 Suggerimento 2
 </summary>
-Come si scrive "Natas" al contrario?
+Da The Hex (altro gioco di Daniel Mullins), sappiamo che Lou Natas è il nome del CEO di GameFuna.
 </details>
 
 <details>
@@ -140,7 +128,7 @@ Soluzione
 
 ![](https://lh3.googleusercontent.com/ElNzIA1TCXnu-ZUM8uth3FFwVz7FIzi0VfaU_UvpKvhgS3YbL4TlmRB6ojM1cmvSBeCPV5aCpdltKMYLlAg2R3pxE-McevDJaxOI6ialqHrzumU5U8JK-WCRjY7YOSGaaDw3eC-2=s1600)
 
-Il link fornito per il modello Beeper, infatti, non esiste. I due punti interrogativi nel collegamento indicano che è necessario sostituire `P3RHAPS??` con i caratteri equivalenti dell'URL. Quindi la seconda parte del codice è `8339344??`.
+All'interno del collegamento è possibile visualizzare una stringa di numeri dopo il nome dell'asset e prima di "??". Il numero di caratteri è uguale al numero di caratteri dell'indizio. Quindi la seconda parte del codice è `8339344??`.
 
 </details>
 
@@ -148,22 +136,14 @@ Il link fornito per il modello Beeper, infatti, non esiste. I due punti interrog
 
 `BL00D$L3TT3R80X`.
 
-Non lo hai risolto, ma in realtà ci sei andato più vicino di quanto tu creda.
+Non lo hai risolto, ma in realtà ci sei andato più vicino di quanto tu creda. Ovviamente l'indizio si legge `Blood Letterbox`.
 
 <details>
 <summary>
-Suggerimento 1
+Suggerimento
 </summary>
 
-Cosa potrebbe mai significare `L3TT3R80X`? E la parola `BL00D$` a cosa si riferisce?
-</details>
-
-<details>
-<summary>
-Suggerimento 2
-</summary>
-
-Prova a visitare il Signore delle ossa nell'Atto 2.
+Prova a visitare il Signore delle ossa nell'Atto 3.
 </details>
 
 <details>
@@ -182,12 +162,22 @@ Visitarlo nell'Atto 2 ti darà una chiave per l'Atto 3. Quando vai da lui nell'A
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 La prima cifra è `918234489010|8339344??|8043!$702D!!$666`. Inserendola quando si decodifica `log.txt`, il testo cambierà nel seguente:
 
 ![](https://lh5.googleusercontent.com/QKnz7xBMgggmUcJGJt-S27Is2DhpDwz6wEMn08AnJWBYu_mcckZ_mkT88X_F3WTivFUnN3Web9FPdyh9O10GpNHwQ_3bb31QJYvpBsB298K9y0-mq1CSCxxP9wnHIQ3Gz2Pmj9xh=s1600)
+
+> [1c] Yeah, it did. Poor old Barry Wilkinson (a.k.a. Big <SE:167B> Ear) was imprisoned literally hours after these words were written to the<P:TRU|23K> disk. He did eventually get back to the states but I have not had any luck conta<2F!00R|ARCH>cting him... There are actually a shit ton of Barry Wilkinsons! And it might not even be his real name...
+
+> [2c] Eureka! That explains so much actually. I could not figure out why this disk would be tossed into a crate with a bunch of blan<IV$NE>k ones. Barry's plan to smuggle it out this way seems contrived at best, but I can't imagine the pressure he was under over there.``
+
+> [3c] Indeed, Barry, indeed.
+
+> [4c] Fuck you too Mr. Kaminski! They never told us that.
+
+> [5c] Yes, he is equally an<W#GAME?>gry in person.
 
 Si noti che la parte sopra è ancora testo cifrato illeggibile, ma ci sono nuovi indizi tra i `<` and `>`! 
 Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
@@ -209,7 +199,7 @@ La cifra
 Suggerimento 1
 </summary>
 
-Queste lettere in realtà, sono molte abbreviazioni.
+Queste lettere in realtà, sono molte abbreviazioni. Può essere interpretato come `SE:167 BP:true`.
 </details>
 
 <details>
@@ -217,7 +207,7 @@ Queste lettere in realtà, sono molte abbreviazioni.
 Suggerimento 2
 </summary>
 
-`SE` sta per "Save Editing" e/o "Story Event".
+`SE` sta per "Story Evenst" e `BP` per "Bonelord Puzzle".
 </details>
 
 <details>
@@ -230,22 +220,21 @@ Cambia qualcosa nel gioco se modifichi il tuo file `SaveFile.gwsave` (nella cart
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
-Apri il tuo `SaveFile.gwsave` e apporta le seguenti modifiche:
+Devi essere nell'Atto 1. Apri il tuo `SaveFile.gwsave` (C:\Program Files (x86)\Steam\steamapps\common\Inscryption
+) e aggiungi "167" all'elenco $rcontent sotto "storyEvents" (assicurati che ci sia una virgola tra esso e il numero che successivo e di incrementare "$rlength" di 1).
 
-Scrivi "167" nell'oggetto degli eventi completati:
+![](https://github.com/Khanattila/inscryption-secrets-hints/blob/main/images/saveFile.png)
 
-![](https://lh3.googleusercontent.com/g_lEu5w6Ylhx-n6ncFjgjVYm9gpEfosetgkIqXVLh3mIafjVswsYAeSVNNZBZZMp8f9tTO-2Sqnd0HQppZa-2lv1gjv4PrInW7G7BdWwGN5uS-5cxtR94rP2xi91aOWtYzJBQDlK=s1600)
+Come detto, `BP` si riferisce al "Bonelord Puzzle" e deve essere attivo, ossia deve essere visibile nella stanza. Si può modificare il file di salvataggio per farlo apparire.
 
-Setta "bonelordPuzzleActive" a "true":
+![](https://github.com/Khanattila/inscryption-secrets-hints/blob/main/images/bonelordPuzzleActive.png)
 
-![](https://lh6.googleusercontent.com/hmwkWUk27Rcj1-r-fGTXcEoH43uvBTa2KTi9QSK16Ah0bTnyVQODqP6PrXnTMKtgr46VLscT9a7M_HAuuwIyssc9iToneq6yH11-1Y80f9UBSL76KYFueYXLQ4Uu9oHmVZJuEsVR=s1600)
+Cliccando sul teschio molte volte, apparirà il seguente messaggio: `IAMLRNED2MCH`.
 
-e poi vai (attraverso, ad esempio, la selezione del capitolo) al capitolo 2 (la cabina di Leshy dopo il tutorial), puoi fare clic sul teschio del Signore delle Ossa molte volte.
-
-Quando i suoi occhi si illuminano di rosso, mostrerà il seguente messaggio: `IAMLRNED2MCH`. È normale che il gioco vada in crash.
+![](https://github.com/Khanattila/inscryption-secrets-hints/blob/main/images/bonelordPuzzle.png)
 </details>
 
 ## Indizio 2.2
@@ -284,7 +273,7 @@ Lista delle carte nell'atto 1:
 - https://cards.vladde.me/downloads/2022-01-07/it.pdf
  
 Ogni lettera si riferisce a qualcosa di preciso:
-- Il "2", che tra l'altro è presente due volte, nel Karnöffel si riferisce alla carta Deuce.
+- Il "2" nel Karnöffel si riferisce alla carta Deuce.
 - Il "3" si riferisce al triplo attacco.
 - La "k" si riferisce a una carta con "king" ("re") nel nome.
 </details>
@@ -376,7 +365,7 @@ Spero che tu sia in grado di decodificare il codice morse: `-... .. --. . .- .-.
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 Il codice Morse si traduce in 'BIGEAR'. Si riferisce a Reginald/Barry, ma è anche la prima parte della soluzione.
@@ -408,7 +397,7 @@ Il pulsante "Nuova Partita" nell'Atto 3. Notare che nell'Atto 1 lampeggia in mod
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quindi il codice finale è `BIGEAR$NO#CHANCE`
@@ -418,7 +407,7 @@ Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quind
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 Seconda cifra: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`
@@ -436,9 +425,10 @@ Testo risultante:
 
 È scritto in polacco, ma ecco la traduzione in inglese: 
 
-> [1b] I have failed to break that encryption.<BCK2B3> I shouldn't even be, but what can I do to kill the fucking time?
+> [1b] I couldn't crack that encryption.<BCK2B3> I shouldn't even be, but what can I do to kill the fucking time?
 >
-> [2b] You fucking idiot. the fate of the WORLD, if you take further effects into account ... and throw it into a chest with lots of identical disks? Now we gotta kiss these fucking Russians' shoes or risk a <GNN!NGIMA> worst fucking fate. I certainly have better things to do than read and reread this very secret disc. But <NATEE##|B1> no, you fucking idiots at GameFuna have to finish your game. ITS FUCKING <RCHK1N$> COVER, PEOPLE! [4c] Nobody will play it. Just give me a Super Weasel Kid clone so that I can print it out lest he knock on mine at eleven o'clock in the evening<$56-57M> A Russian with a rise of 8 feet. [5c]
+> [2b] Fucking idiot. The fate of the WORLD if you consider the far-reaching effects... and throw it into a chest with lots of identical disks? Now we have to kiss these fucking Russians' shoes or risk <GNN!NG|MA> the worst fucking fate. I certainly have better things to do than read and reread this top-secret disc. But <NATEE##|B1> no, the fucking idiots at GameFun have to finish their game. IT'S A FUCKING <RCHK1N$> COVER, PEOPLE! [4c] Nobody will play it. 
+Just give me a clone of the Super Weasel Kid so I can print it out so I don't get a knock on my door at eleven o'clock <$56-57M> by an 8-foot Russian. [5c]
 
 Nuovo testo tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il terzo indizio.
 </details>
@@ -530,7 +520,7 @@ Forse qualcosa di questi "Aqua Romans" può essere trovato altrove?
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 È saltato fuori che Aqua Romans è un gioco di carte (stile "Smash-up") che Daniel Mullins ha realizzato molti anni fa.
@@ -591,7 +581,7 @@ The Birchkin was featured in an earlier never-released game called 'Catch Monste
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 The Birchkin is the only monster with the 'Pacifism' ability.
 
@@ -681,7 +671,7 @@ turns into
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 Third cypher: `WHTL!ESAHEAD|ANTONY###|PACIFISM$$0044!3`
