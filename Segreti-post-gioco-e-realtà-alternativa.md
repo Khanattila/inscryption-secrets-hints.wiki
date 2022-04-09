@@ -1,8 +1,8 @@
-# Segreti post-partita
+# Nota
 
 Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per [Sabaku no Sutorrimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
 
-## Cosa si nasconde alle coordinate GPS?
+# Cosa si nasconde alle coordinate GPS?
 Due persone, conosciute come Nutsfornuts e MemesPraysnek nel Discord di Inscryption, [si sono recati alle coordinate in diretta su Discord](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batterie dei telefoni si stavano scaricando, quindi si sono diretti verso la città alla ricerca di una power bank.
 
 Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hanno quindi deciso di incontrare Nutsfornuts e MemesPraysnek per aiutarli a trovare le cordinate precise; insieme sono tornati alle coordinate nel parco: https://clips.twitch.tv/ArbitraryHotCockroachPicoMause-w4I4hGivhsCmFXUM.
@@ -15,9 +15,9 @@ Il contenuto del disco è stato letto e trasmesso in streaming. Purtroppo il vid
 
 La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned" fosse in realtà gestito da Daniel Mullins. Lo scopo di questo account, era dare un suggerimento per il proseguimento dell'ARG, motivo per cui oggi risulta cancellato.
 
-## Voglio sbloccare i DATI_VECCHI. Da dove iniziare?
+# Voglio sbloccare i DATI_VECCHI
 
-Hai già trovato l'indizio fondamentale (penultimo video ERROR nella terza e ultima serie di video se vuoi farli rivedere):  `MYCOLOG1ST12|P3RH4PS??|BL00D$L3TT3R80X`.
+Da dove iniziare? Hai già trovato l'indizio fondamentale (penultimo video ERROR nella terza e ultima serie di video se vuoi farli rivedere):  `MYCOLOG1ST12|P3RH4PS??|BL00D$L3TT3R80X`.
 
 <details>
 <summary>
@@ -28,7 +28,7 @@ Immagine del post-it
 
 </details>
 
-## Da dove posso iniziare con questo primo indizio?
+## Il primo indizio
 
 L'indizio è una cifra, che nel linguaggio più tecnico indica un metodo di crittografia o decrittografia, in parole più semplici, dobbiamo decodificare un file piuttosto che mettere una password. 
 
