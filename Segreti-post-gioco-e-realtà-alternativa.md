@@ -280,7 +280,7 @@ Ogni lettera si riferisce a qualcosa di preciso:
 
 <details>
 <summary>
-Risposta 1
+Soluzione
 </summary>
 
 Devi giocare le seguenti carte nell'ordine indicato:
@@ -316,7 +316,7 @@ Leggi qualcosa sia su un "pavimento" (floor) che su un "tetto" (roof). Guarda ne
 
 <details>
 <summary>
-Risposta 2
+Soluzione
 </summary>
 
 Guardando la casa del Leshy nell'Atto 2, puoi vedere il codice di sicurezza e i buchi sul tetto della baracca. Utilizzando il numero di fori come numeri, si può creare il codice '27341'.
