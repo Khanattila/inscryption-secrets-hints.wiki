@@ -469,7 +469,7 @@ Usa la cifra ottenuta dall'indizio 2: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`.
 
 <details>
 <summary>
-Risposta
+Soluzione
 </summary>
 
 In questo modo completando il gioco, si avrà il seguente messaggio.
