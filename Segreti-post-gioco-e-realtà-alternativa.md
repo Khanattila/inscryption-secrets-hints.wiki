@@ -2,18 +2,32 @@
 
 Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per [Sabaku no Sutorrimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
 
-# Cosa si nasconde alle coordinate GPS?
-Due persone, conosciute come Nutsfornuts e MemesPraysnek nel Discord di Inscryption, [si sono recati alle coordinate in diretta su Discord](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia, la batterie dei telefoni si stavano scaricando, quindi si sono diretti verso la città alla ricerca di una power bank.
+# Curiosità
 
-Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hanno quindi deciso di incontrare Nutsfornuts e MemesPraysnek per aiutarli a trovare le cordinate precise; insieme sono tornati alle coordinate nel parco: https://clips.twitch.tv/ArbitraryHotCockroachPicoMause-w4I4hGivhsCmFXUM.
+## Cosa si nasconde alle coordinate GPS?
 
-Video completo per chi fosse interessato: [da 1:02:05](https://drive.google.com/file/d/1b2K0tryq31BJSsAn0SaFeA-i7nCUxyc4/view).
+`49.301911N, 123.141549W`
 
-Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato una scenetta durante l'incontro. Nutsfornuts ha infatti ricevuto il floppy da Daniel. Per la precisione, un floppy alternativo, che non era nel fango da mesi per assicurarsi che potesse essere letto. 
+Due persone, conosciute come Nutsfornuts e MemesPraysnek nel Discord di Inscryption, si sono recati alle coordinate (Stanley Park, vicino Vancouver, Canada) mentre erano in chat vocale su [Discord](https://twitter.com/DMullinsGames/status/1451226445313810433). Tuttavia le batterie dei loro telefoni si stavano scaricando, quindi si sono diretti verso la città alla ricerca di una power bank.
 
-Il contenuto del disco è stato letto e trasmesso in streaming. Purtroppo il video non è più disponile, ma all'interno c'era un singolo file di testo chiamato `file` su cui scritto `thisguymoaned`.
+Daniel Mullins, il creatore del gioco, e l'attore Kevin Saxby (Luke Carder) hanno quindi deciso di incontrare Nutsfornuts e MemesPraysnek per aiutarli a trovare le cordinate precise. I quattro si sono quindi diretti alle coordinate nel parco: https://clips.twitch.tv/ArbitraryHotCockroachPicoMause-w4I4hGivhsCmFXUM.
 
-La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned" fosse in realtà gestito da Daniel Mullins. Lo scopo di questo account, era dare un suggerimento per il proseguimento dell'ARG, motivo per cui oggi risulta cancellato.
+Il video completo per chi fosse interessato: [da 1:02:05](https://drive.google.com/file/d/1b2K0tryq31BJSsAn0SaFeA-i7nCUxyc4/view).
+
+Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi hanno organizzato questa scenetta durante l'incontro. Nutsfornuts e MemesPraysnek hanno infine ricevuto il floppy da Daniel. Per la precisione, due floppy, uno rosso che era stato usato durante le riprese del gioco e che era stato nel fango per mesi, risultato poi vuoto, e uno nero, contenente un segreto.
+
+I dischi sono stati letti in streaming. Purtroppo il video non è più disponile, ma all'interno del floppy nero, c'era un singolo file di testo chiamato `file` su cui scritto `thisguymoaned`.
+
+La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned" fosse in realtà gestito da Daniel Mullins. Lo scopo di questo account era dare la soluzione a un'enigma per il proseguimento dell'ARG. L'account oggi risulta cancellato, ma in ogni caso la comunità aveva già risolto autonomamente l'enigna in questione.
+
+## Canale YouTube
+
+![](https://github.com/Khanattila/inscryption-secrets-hints/blob/main/images/youtube.png)
+
+- Il canale Lucky Carder è stato creato per un Discord ARG prima del rilascio del gioco.
+- Non è canonico.
+- L'ARG ha rivelato uno dei trailer del gioco dicendo che la data di uscita sarebbe stata annunciata presto.
+- Questo ARG è stato creato da Secundus#0616 e MrInvizible#8900.
 
 # Voglio sbloccare i DATI_VECCHI
 
@@ -928,5 +942,4 @@ PSA: The ‘Lucky Carder’ YouTube-channel (this one) is created and maintained
 
 
 And the final line, The End, signifies the ARG is now over.
-
 </details>
