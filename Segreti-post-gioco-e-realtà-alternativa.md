@@ -690,131 +690,11 @@ Pagina originale:
 <summary>
 Soluzione
 </summary>
-Tre floppy disk sono stati spediti a tre persone diverse, questi i file all'interno.
+I dischi di backup Kaminski sono stati ricevuti da tre persone che hanno inserito le loro informazioni sotto forma del sito Kaminski. Questi i file all'interno.
 
 
 **backup_1##.txt**
 
-`e-Fu#######`
-
-`THANKYOUFOR#||`
-
-`Th# ###`
-
-
-**backup_#2#.txt**
-
-`####QZ6h###`
-
-`|PLAYING##|`
-
-`##e E##`
-
-
-**backup_##3.txt**
-
-`########TS0`
-
-`||NSCRYPTIONFRIEND`
-
-`### #nd`
-
-
-**Versione completa:**
-
-`e-FuQZ6hTS0`
-
-`THANKYOUFOR#|PLAYING##|NSCRYPTIONFRIEND`
-
-`The End`
-</details>
-
-## Indizio finale
-
-<details>
-<summary>
-La cifra
-</summary>
-
-Kaminski Backup Disks were received by multiple individuals, presumably people that entered their information in the form of the Kaminski site. They are listed below in the order they were received in the mail.
-
-</details>
-
-<details>
-<summary>
-Disk 1
-</summary>
-
-The first Kaminski disk arrived and progress opening it was [livestreamed](https://www.google.com/url?q=https://www.twitch.tv/videos/1189224338&sa=D&source=editors&ust=1639707838422000&usg=AOvVaw0TDOYrjuHa9VsA3ZcZ1riy).
-
-<details>
-<summary>
-Images
-</summary>
-
-![](https://lh3.googleusercontent.com/oYDW2jYSOuck2vnOaZdqrLa9SQ5b7Oo2h0FjIxvY-beDcc7SFyGL8WCguR0s17hnZ83BA2s7f_cjVmU6LIqBdH49WQ0FSb1CrPJrAgwSNOgTsIgY83WufTpUPI3Y3icozw)
-
-![](https://lh4.googleusercontent.com/SUkkKU8KlYrwg2oENSTwH3v4pvFLh3Ncz1n7yvqIiWkbMnRX8rKxbYIXXkrqr89Mf65193prQaddMz79pO4A7Y00aXf9jJ5F7fft3mHz0fDe1Ha0rXpLQmzu7QVv520S4A)
-
-</details>
-
-The floppy disk contained a single file, with the filename `backup_#2#.txt`
-
-Contents:
-
-    ####QZ6h###
-
-
-    |PLAYING##|
-
-
-    ##e E##
-
-Due to the filename and contents replaced with `#` signs, it was assumed that there were two other floppy disks with the remaining contents.
-
-It was also assumed that the first line might refer to a YouTube video ID, the second line is the middle part of another three part cypher due to the pipes, and the last line stands for `the End
-
-Even though this was only a third of the Risposta, people were able to put together the fourth and final cypher by coming up with possible solutions that would fit with both `|PLAYING##|` and the assumed `the End`. The Risposta is shown below.
-
-</details>
-
-<details>
-<summary>
-Disk 2
-</summary>
-
-The floppy disk contained a single file, with the filename `backup_##3.txt`
-
-Contents:
-
-    ########TS0
-
-
-    |NSCRYPTIONFRIEND
-
-
-    ### #nd
-
-The package was addressed to Luke Carder.
-
-<details>
-<summary>
-Images
-</summary>
-
-![](https://lh5.googleusercontent.com/yg42LNh3VEe0Dnbe4bW8SLqP82pgrgwYItk9TdiQ4PYENTN2V4DRXreH8D1HQSrBTU0EDyOYpuq4POFqhlgLiVGH_bkRrg4zxlFrO7xcBtxo9L62f4kpZ_bwpAPiwlJTsg)
-
-</details>
-</details>
-
-<details>
-<summary>
-Disk 3
-</summary>
-
-The floppy disk contained a single file, with the filename `backup_1##.txt`
-
-Contents:
 
     e-Fu#######
 
@@ -824,22 +704,32 @@ Contents:
 
     Th# ###
 
-<details>
-<summary>
-Images
-</summary>
 
-![](https://lh3.googleusercontent.com/cKZFiemAdbq2c_HlX6vpsaEr9Ls9SNPNn5Dgfp3uWfT1JEOb0JMHDVpwoMf8d8ZGsM_Yl2yBi8hk5RUjLAUgZFP4Ktdc2UFh9soqPFB3Tt2anx9sOMewZfFfibWKdrj1OQ)
+**backup_#2#.txt**
 
-</details>
-</details>
 
-<details>
-<summary>
-Risposta
-</summary>
+    ####QZ6h###
 
-The complete contents of all three disks:
+
+    |PLAYING##|
+
+
+    ##e E##
+
+
+**backup_##3.txt**
+
+
+    ########TS0
+
+
+    ||NSCRYPTIONFRIEND
+
+
+    ### #nd
+
+
+**Versione completa:**
 
     e-FuQZ6hTS0
 
@@ -847,17 +737,25 @@ The complete contents of all three disks:
 
     The End
 
+[Questa la diretta streaming](https://www.google.com/url?q=https://www.twitch.tv/videos/1189224338&sa=D&source=editors&ust=1639707838422000&usg=AOvVaw0TDOYrjuHa9VsA3ZcZ1riy) e una immagine:
+
+![](https://lh3.googleusercontent.com/oYDW2jYSOuck2vnOaZdqrLa9SQ5b7Oo2h0FjIxvY-beDcc7SFyGL8WCguR0s17hnZ83BA2s7f_cjVmU6LIqBdH49WQ0FSb1CrPJrAgwSNOgTsIgY83WufTpUPI3Y3icozw)
+</details>
+
+## La cifra finale
+
 <details>
 <summary>
-The Final Cypher
+La cifra
 </summary>
 
-Final cypher: `THANKYOUFOR#|PLAYING##|NSCRYPTIONFRIEND`
+`THANKYOUFOR#|PLAYING##|NSCRYPTIONFRIEND`.
 
-As before, decode and save `log.txt` using the first three cyphers if you haven't already, and then decode with the final cypher.
+Come prima, decodifica e salva `log.txt` usando le prime tre cifre se non l'hai già fatto, quindi decodifica con la cifra finale.
 
-The final part of `log.txt` is shown here, in Russian:
+La parte finale di `log.txt` è mostrata qui, in russo:
 ![](https://lh6.googleusercontent.com/E5irbGya3vX0wFDnobGU3hqEVaDUmN5L3uqKxSH2EhtoD-2oDHoNpEd14-PzEDUei2iy1dTVmGLV9ZldXFUzaCFH5PJ-SwwDFrz3gav7A7dAwODoxSIVSk42PURPh9-l-w)
+</details>
 
 <details>
 <summary>
