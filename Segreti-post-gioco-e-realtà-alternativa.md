@@ -148,7 +148,7 @@ All'interno del collegamento è possibile visualizzare una stringa di numeri dop
 
 `BL00D$L3TT3R80X`.
 
-Non lo hai risolto, ma in realtà ci sei andato più vicino di quanto tu creda. Ovviamente l'indizio si legge `Blood Letterbox`.
+Non lo hai risolto, ma in realtà ci sei andato più vicino di quanto tu creda. L'indizio si legge `Blood Letterbox`.
 
 <details>
 <summary>
