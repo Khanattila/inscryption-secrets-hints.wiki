@@ -18,7 +18,7 @@ Ora, sappiamo che le persone che dissotterrano il floppy vengono uccise, quindi 
 
 I dischi sono stati letti in streaming. Purtroppo il video non è più disponile, ma all'interno del floppy nero, c'era un singolo file di testo chiamato `file` su cui scritto `thisguymoaned`.
 
-La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned" fosse in realtà gestito da Daniel Mullins. Lo scopo di questo account era dare la soluzione a un'enigma per il proseguimento dell'ARG. L'account oggi risulta cancellato, ma in ogni caso la comunità aveva già risolto autonomamente l'enigna in questione.
+La comunità era già a conoscenza del fatto che l'utente Reddit "ThisGuyMoaned" fosse in realtà gestito da Daniel Mullins. Lo scopo di questo account era dare la soluzione a un'enigma per il proseguimento dell'ARG. L'account oggi risulta cancellato, ma in ogni caso la comunità aveva già risolto autonomamente l'enigma in questione.
 
 ## Canale YouTube
 
