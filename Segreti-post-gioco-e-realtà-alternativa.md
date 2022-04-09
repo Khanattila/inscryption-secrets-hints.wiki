@@ -742,7 +742,7 @@ I dischi di backup Kaminski sono stati ricevuti da tre persone che hanno inserit
 ![](https://lh3.googleusercontent.com/oYDW2jYSOuck2vnOaZdqrLa9SQ5b7Oo2h0FjIxvY-beDcc7SFyGL8WCguR0s17hnZ83BA2s7f_cjVmU6LIqBdH49WQ0FSb1CrPJrAgwSNOgTsIgY83WufTpUPI3Y3icozw)
 </details>
 
-## La cifra finale
+## Inserire l'indizio 4
 
 <details>
 <summary>
@@ -759,66 +759,57 @@ La parte finale di `log.txt` è mostrata qui, in russo:
 
 <details>
 <summary>
-The translated Russian
+La traduzione
 </summary>
 
-April 30th, 1945
+> April 30th, 1945
 
-TOP SECRET INFORMATION
+> TOP SECRET INFORMATION
 
-Me and my comrade Maxim took photographs of the corpse and buried it at the drop-off spot at \<DATA CORRUPTED. FOR ANY QUALITY CONCERNS PLEASE CONTACT KAMINSKI DATA STORAGE MFG.\> [1a].
+> Me and my comrade Maxim took photographs of the corpse and buried it at the drop-off spot at \<DATA CORRUPTED. FOR ANY QUALITY CONCERNS PLEASE CONTACT KAMINSKI DATA STORAGE MFG.\> [1a].
 
-We are currently awaiting further instructions in a local tavern, playing a lot of Durak accompanied with a few glasses of vodka[2a].
+> We are currently awaiting further instructions in a local tavern, playing a lot of Durak accompanied with a few glasses of vodka[2a].
 
-We are full and satisfied, yet we didn't say a word about the work we've done today. We feel like we're coming close to the End of such a long journey.[1b]
+> We are full and satisfied, yet we didn't say a word about the work we've done today. We feel like we're coming close to the End of such a long journey.[1b]
 
 </details>
 
 <details>
 <summary>
-Combining all logs using the [..] references
+La versione completa
 </summary>
 
-April 30th, 1945
+> April 30th, 1945
 
-TOP SECRET INFORMATION
+> TOP SECRET INFORMATION
 
-Me and my comrade Maxim took photographs of the corpse and buried it at the drop-off spot at \<DATA CORRUPTED. FOR ANY QUALITY CONCERNS PLEASE CONTACT KAMINSKI DATA STORAGE MFG.\> [1a].
+> Me and my comrade Maxim took photographs of the corpse and buried it at the drop-off spot at \<DATA CORRUPTED. FOR ANY QUALITY CONCERNS PLEASE CONTACT KAMINSKI DATA STORAGE MFG.\> [1a].
 
-- [1a] This is it. This transcribed journal page reveals the very location of Herr Hitler’s rotting corpse and, more importantly, the precious deck of cards in his jacket pocket (The Karnoffel Code). I cracked the encryption last night. My situation here in the USSR is delicate, but I believe this intelligence warrants an action that may blow my cover. [1c]
-  - [1c] Yeah, it did. Poor old Barry Wilkinson (a.k.a. Big Ear) was imprisoned literally hours after these words were written to the disk. He did eventually get back to the states but I have not had any luck contacting him... There are actually a shit ton of Barry Wilkinsons! And it might not even be his real name. 
-- [1a...] I am now prepared to smuggle the disk out of Moscow to West Berlin, then on <DATA CORRUPTED> Boston. The disk is carefully concealed among many blank ones. [2b][2c]
-  - [2b] Fucking idiot. The fate of the WORLD if you consider the far-reaching effects... and throw it into a chest with lots of identical disks? Now we have to kiss these fucking Russians' shoes or risk the worst fucking fate. I certainly have better things to do than read and reread this top-secret disc. But no, the fucking idiots at GameFun have to finish their game. IT'S A FUCKING COVER, PEOPLE! [4c]
-    - [4c] Fuck you too Mr. Kaminski! They never told us that.
-  - [2b...] Nobody is playing this. Just give me a Super Weasel Kid clone so I can print it out so it doesn't knock on my door at eleven o'clock in the evening by an 8-foot Russian. [5c]
-    - [5c] Yes, he is equally angry in person.
-  - [2c] Eureka! That explains so much actually. I could not figure out why this disk would be tossed into a crate with a bunch of blank ones. Barry's plan to smuggle it out this way seems contrived at best, but I can't imagine the pressure he was under over there.
-- [1a...] I believe this plan will work. And if it does not? Better to lose this old data than allow the Soviets an opportunity to use it.
+> - [1a] This is it. This transcribed journal page reveals the very location of Herr Hitler’s rotting corpse and, more importantly, the precious deck of cards in his jacket pocket (The Karnoffel Code). I cracked the encryption last night. My situation here in the USSR is delicate, but I believe this intelligence warrants an action that may blow my cover. [1c]
+>   - [1c] Yeah, it did. Poor old Barry Wilkinson (a.k.a. Big Ear) was imprisoned literally hours after these words were written to the disk. He did eventually get back to the states but I have not had any luck contacting him... There are actually a shit ton of Barry Wilkinsons! And it might not even be his real name. 
+> - [1a...] I am now prepared to smuggle the disk out of Moscow to West Berlin, then on <DATA CORRUPTED> Boston. The disk is carefully concealed among many blank ones. [2b][2c]
+>   - [2b] Fucking idiot. The fate of the WORLD if you consider the far-reaching effects... and throw it into a chest with lots of identical disks? Now we have to kiss these fucking Russians' shoes or risk the worst fucking fate. I certainly have better things to do than read and reread this top-secret disc. But no, the fucking idiots at GameFun have to finish their game. IT'S A FUCKING COVER, PEOPLE! [4c]
+>     - [4c] Fuck you too Mr. Kaminski! They never told us that.
+>   - [2b...] Nobody is playing this. Just give me a Super Weasel Kid clone so I can print it out so it doesn't knock on my door at eleven o'clock in the evening by an 8-foot Russian. [5c]
+>     - [5c] Yes, he is equally angry in person.
+>   - [2c] Eureka! That explains so much actually. I could not figure out why this disk would be tossed into a crate with a bunch of blank ones. Barry's plan to smuggle it out this way seems contrived at best, but I can't imagine the pressure he was under over there.
+> - [1a...] I believe this plan will work. And if it does not? Better to lose this old data than allow the Soviets an opportunity to use it.
 
-We are currently awaiting further instructions in a local tavern, playing a lot of Durak accompanied with a few glasses of vodka[2a].
+> We are currently awaiting further instructions in a local tavern, playing a lot of Durak accompanied with a few glasses of vodka[2a].
 
-- [2a] How fitting. [3c]
-  - [3c] Indeed, Barry, indeed.
+> - [2a] How fitting. [3c]
+>   - [3c] Indeed, Barry, indeed.
 
-We are full and satisfied, yet we didn't say a word about the work we've done today. We feel like we're coming close to the End of such a long journey.[1b]
+> We are full and satisfied, yet we didn't say a word about the work we've done today. We feel like we're coming close to the End of such a long journey.[1b]
 
-- [1b] I couldn't crack that encryption. I shouldn't even be, but what can I do to kill the fucking time?
-
-</details>
+> - [1b] I couldn't crack that encryption. I shouldn't even be, but what can I do to kill the fucking time?
 </details>
 
+## La fine
 <details>
 <summary>
-The YouTube Video
+???
 </summary>
 
-The first line on the disks was in fact a YouTube video, and it can be seen here:  
-https://youtu.be/e-FuQZ6hTS0
-
-PSA: The ‘Lucky Carder’ YouTube-channel (this one) is created and maintained by a group of moderators from the Daniel Mullins Discord server (together with Kevin Saxby, the actor playing Luke Carder).  It is not canon nor a part of this ARG, and Daniel Mullins is not involved in it.
-
-</details>
-
-
-And the final line, The End, signifies the ARG is now over.
+`e-FuQZ6hTS0`, non credo che serva spiegarti cos'è :=)
 </details>
