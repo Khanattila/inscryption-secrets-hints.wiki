@@ -1,6 +1,6 @@
 # Nota
 
-Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per [Sabaku no Sutorrimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
+Questa guida è basata sulla versione originale scritta da [Qqwy](https://github.com/Qqwy) e dalla [community](https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit) di Inscryption. Adattata per [Sabaku no Sutoriimaa](https://www.twitch.tv/sabaku_no_sutoriimaa).
 
 # Curiosità
 
