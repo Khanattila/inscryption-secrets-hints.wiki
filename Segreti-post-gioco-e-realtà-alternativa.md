@@ -348,7 +348,7 @@ In realtà, la vera soluzione all'enigma non è quella che ho riportato. Infatti
 
 <details>
 <summary>
-La cifra
+L'indizio
 </summary>
 
 `ARCHIV$NEW#GAME?`.
@@ -454,7 +454,7 @@ C'è del testo strano tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. 
 
 <details>
 <summary>
-La cifra
+L'indizio
 </summary>
 
 `BCK2B3GNN!NG`
