@@ -501,7 +501,7 @@ In questo modo completando il gioco, si avrà il seguente messaggio.
 
 <details>
 <summary>
-La cifra
+L'indizio
 </summary>
 
 `MANATEE##`
@@ -554,7 +554,7 @@ La soluzione è `ANTONY###`, chiaro riferimento alla carta "Manatee Antony". Que
 
 <details>
 <summary>
-La cifra
+L'indizio
 </summary>
 
 `B1RCHK1N$$56-57M`
