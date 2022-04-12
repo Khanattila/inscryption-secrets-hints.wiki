@@ -46,7 +46,7 @@ Immagine del post-it
 
 </details>
 
-L'indizio è una cifra, che nel linguaggio più tecnico indica un metodo di crittografia o decrittografia, in parole più semplici, dobbiamo decodificare un file piuttosto che mettere una password. 
+L'indizio porta ad una cifra, che nel linguaggio più tecnico indica un metodo di crittografia o decrittografia. In parole più semplici, dobbiamo decodificare un file piuttosto che inserire una password. 
 
 Questo formato di cifra è noto dai precedenti giochi realizzati da Daniel Mullins. Significa che le parti divise da `|`, come facilmente intuibile, sono indizi separati che portano a tre diverse risposte, che, una volta combinate, danno la risposta completa.
 
@@ -203,7 +203,7 @@ Mettendo insieme il testo otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 
 <details>
 <summary>
-La cifra
+L'indizio
 </summary>
 
 `SE:167BP:TRU`.
@@ -256,7 +256,7 @@ Cliccando sul teschio molte volte, apparirà il seguente messaggio: `IAMLRNED2MC
 
 <details>
 <summary>
-La cifra
+L'indizio
 </summary>
 
 `23K2F!00R`.
